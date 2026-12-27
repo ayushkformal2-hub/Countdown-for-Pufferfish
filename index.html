@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf4ff">
+  <meta name="description" content="A little time capsule for Vanya — a New Year greeting from Ayush.">
+  <title>A Little Time Capsule — For Vanya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="intro-gate" id="introGate" aria-label="A little surprise is waiting">
+    <div class="gate-sky" aria-hidden="true"><span>✦</span><span>✧</span><span>·</span><span>✦</span><span>♡</span></div>
+    <div class="gate-card">
+      <div class="gate-kicker">A SMALL MYSTERY FOR YOU</div>
+      <div class="gate-moon" aria-hidden="true">☾</div>
+      <p class="gate-script">psst… Vanya</p>
+      <h1 class="gate-title">Something lovely<br>is waiting <em>inside.</em></h1>
+      <p class="gate-copy">A little time capsule. A few familiar faces. And a tiny surprise saved just for this moment.</p>
+      <button class="gate-open" id="openCapsule" type="button"><span class="gate-seal">✳</span> Unseal your surprise <span aria-hidden="true">↗</span></button>
+      <span class="gate-foot">MADE WITH A LITTLE MYSTERY · 2027</span>
+    </div>
+    <span class="gate-orbit orbit-left" aria-hidden="true">✧</span><span class="gate-orbit orbit-right" aria-hidden="true">✦</span>
+  </div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="A Little Time Capsule home">
+      <span class="brand-mark">✳</span><span>A little time capsule</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#memories">Memories</a>
+      <a href="#dedication">A note for you</a>
+    </nav>
+    <button class="sound-toggle" id="musicToggle" type="button" aria-pressed="false">
+      <span class="sound-icon" aria-hidden="true">♫</span><span id="musicLabel">Sound off</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> A tiny keepsake for a brand-new year</div>
+        <p class="script-kicker">A little time capsule</p>
+        <div class="year-line" aria-label="2026 to 2027"><span>2026</span><i>→</i><strong>2027</strong></div>
+        <h1>HAPPY NEW YEAR,<br><em>Vanya!</em></h1>
+        <p class="hero-intro">One more year of memories, little moments, silly smiles and stories still waiting to happen.</p>
+        <div class="countdown-shell">
+          <div class="countdown-heading"><span class="live-dot"></span><span id="countdownCaption">Counting down to a fresh beginning</span></div>
+          <div class="countdown" id="countdown" aria-label="Countdown to New Year">
+            <div class="time-unit"><strong id="days">00</strong><span>Days</span></div>
+            <b class="time-colon">:</b>
+            <div class="time-unit"><strong id="hours">00</strong><span>Hours</span></div>
+            <b class="time-colon">:</b>
+            <div class="time-unit"><strong id="minutes">00</strong><span>Minutes</span></div>
+            <b class="time-colon">:</b>
+            <div class="time-unit"><strong id="seconds">00</strong><span>Seconds</span></div>
+          </div>
+          <p class="countdown-foot">1 January 2027 · 12:00 AM · India Standard Time</p>
+        </div>
+        <div class="hero-actions">
+          <a class="primary-button" href="#memories">Open the time capsule <span>↗</span></a>
+          <button class="text-button" id="previewCelebration" type="button">Preview the midnight moment <span>✦</span></button>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Original cartoon mascots: a cheerful little character and a pufferfish">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <span class="float-star star-a">✦</span><span class="float-star star-b">✧</span>
+        <span class="float-heart">♡</span><span class="float-spark">✳</span>
+        <div class="mascot-card">
+          <svg class="mischief-mascot" viewBox="0 0 240 270" role="img" aria-label="Original playful cartoon mascot">
+            <ellipse cx="120" cy="246" rx="69" ry="12" fill="#d8b7d6" opacity=".35"/>
+            <path d="M66 91 Q55 40 95 29 Q130 4 165 32 Q192 52 177 99 L184 180 Q180 224 122 225 Q65 225 57 183Z" fill="#f3a4a9" stroke="#46364f" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M80 56 Q101 15 143 34 Q164 43 174 70 Q146 57 126 68 Q101 79 80 56Z" fill="#46364f"/>
+            <path d="M82 104 Q98 91 111 107" fill="none" stroke="#46364f" stroke-width="5" stroke-linecap="round"/>
+            <path d="M137 107 Q151 91 166 105" fill="none" stroke="#46364f" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="99" cy="126" rx="8" ry="12" fill="#46364f"/><ellipse cx="151" cy="126" rx="8" ry="12" fill="#46364f"/>
+            <path d="M112 151 Q123 163 137 150" fill="none" stroke="#46364f" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="80" cy="145" rx="13" ry="7" fill="#e97e92" opacity=".8"/><ellipse cx="169" cy="145" rx="13" ry="7" fill="#e97e92" opacity=".8"/>
+            <path d="M58 179 Q32 164 27 188 Q25 209 64 211 M181 179 Q211 163 216 188 Q218 209 179 211" fill="#f3a4a9" stroke="#46364f" stroke-width="5" stroke-linecap="round"/>
+            <path d="M94 218 L88 238 M148 218 L154 238" stroke="#46364f" stroke-width="6" stroke-linecap="round"/>
+            <path d="M82 238 Q91 231 102 239 M140 239 Q151 231 162 238" stroke="#46364f" stroke-width="5" stroke-linecap="round"/>
+            <path d="M103 82 Q118 73 132 82" stroke="#fff0d6" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+          <span class="mascot-label">little mischief energy</span>
+        </div>
+        <div class="puffer-card">
+          <svg class="puffer" viewBox="0 0 180 160" role="img" aria-label="Cute pastel pufferfish">
+            <g stroke="#8e76ad" stroke-width="3" stroke-linejoin="round">
+              <path d="M90 16 L99 1 L107 20 L124 8 L126 29 L147 23 L142 43 L165 48 L149 63 L174 78 L151 88 L166 107 L143 109 L146 132 L125 122 L113 148 L98 130 L82 151 L73 128 L51 139 L53 115 L29 116 L40 96 L16 84 L39 72 L21 53 L47 51 L42 29 L65 38 L75 16Z" fill="#f9d5e6"/>
+              <circle cx="91" cy="83" r="49" fill="#f7c6dd"/>
+              <ellipse cx="74" cy="78" rx="5" ry="8" fill="#46364f" stroke="none"/>
+              <ellipse cx="108" cy="78" rx="5" ry="8" fill="#46364f" stroke="none"/>
+              <path d="M83 95 Q91 103 100 95" fill="none" stroke="#46364f" stroke-width="3" stroke-linecap="round"/>
+              <ellipse cx="62" cy="92" rx="9" ry="5" fill="#ed9cb9" stroke="none"/>
+              <ellipse cx="119" cy="92" rx="9" ry="5" fill="#ed9cb9" stroke="none"/>
+              <path d="M43 82 Q24 72 22 90 Q29 103 45 98 M138 82 Q158 72 160 90 Q153 103 137 98" fill="#eeb0ce"/>
+              <path d="M87 131 L79 144 L97 141Z" fill="#c9b8f2"/>
+            </g>
+          </svg>
+          <span>puff says: you got this!</span>
+        </div>
+        <div class="character-stickers" aria-label="Little friends from the Nohara neighbourhood">
+          <button class="character-sticker sticker-shin" type="button" data-message="Shinchan says: let's make 2027 extra fun!" aria-label="Shinchan has a message">
+            <svg viewBox="0 0 120 140" role="img" aria-label="Shinchan in his red shirt and yellow shorts">
+              <ellipse cx="59" cy="130" rx="34" ry="6" fill="#9ab8d4" opacity=".35"/>
+              <path d="M35 53 Q25 25 44 14 Q58 3 77 14 Q96 23 86 55 L88 78 Q83 96 59 96 Q34 96 31 78Z" fill="#f3c5a5" stroke="#343b55" stroke-width="3"/>
+              <path d="M31 42 Q25 13 48 10 Q68 -1 84 15 Q94 26 86 43 Q77 31 67 33 Q51 37 42 30 Q40 39 31 42Z" fill="#252b3c"/>
+              <path d="M42 47 Q51 42 58 48 M68 48 Q77 42 84 48" fill="none" stroke="#252b3c" stroke-width="4" stroke-linecap="round"/>
+              <ellipse cx="49" cy="57" rx="3.5" ry="5" fill="#252b3c"/><ellipse cx="77" cy="57" rx="3.5" ry="5" fill="#252b3c"/>
+              <path d="M55 69 Q63 76 72 68" fill="none" stroke="#a64e50" stroke-width="2.5" stroke-linecap="round"/>
+              <ellipse cx="39" cy="67" rx="7" ry="4" fill="#e98b8c"/><ellipse cx="87" cy="67" rx="7" ry="4" fill="#e98b8c"/>
+              <path d="M35 91 Q59 82 84 91 L89 117 L30 117Z" fill="#e94e56" stroke="#343b55" stroke-width="3"/>
+              <path d="M39 115 L79 115 L83 128 L67 130 L61 121 L54 130 L36 128Z" fill="#f4d25e" stroke="#343b55" stroke-width="3"/>
+              <path d="M42 95 L26 105 M79 95 L94 105" stroke="#f3c5a5" stroke-width="8" stroke-linecap="round"/>
+            </svg><span>Shinchan</span>
+          </button>
+          <button class="character-sticker sticker-shiro" type="button" data-message="Shiro found a little star and saved it for you." aria-label="Shiro has a message">
+            <svg viewBox="0 0 120 120" role="img" aria-label="Shiro the fluffy white dog">
+              <ellipse cx="60" cy="108" rx="32" ry="5" fill="#9ab8d4" opacity=".3"/>
+              <path d="M30 50 Q13 18 28 12 Q46 10 49 39 Q64 29 79 39 Q94 11 106 22 Q113 42 88 57 Q100 79 84 94 Q62 108 39 91 Q21 75 30 50Z" fill="#fff" stroke="#7e91ad" stroke-width="3"/>
+              <path d="M35 45 Q22 23 30 21 Q42 20 44 47 M82 46 Q96 24 102 30 Q104 42 86 54" fill="#fff" stroke="#7e91ad" stroke-width="2.5"/>
+              <ellipse cx="48" cy="62" rx="4" ry="6" fill="#29354c"/><ellipse cx="73" cy="62" rx="4" ry="6" fill="#29354c"/>
+              <ellipse cx="61" cy="72" rx="6" ry="4" fill="#29354c"/><path d="M55 79 Q61 84 67 79" fill="none" stroke="#29354c" stroke-width="2" stroke-linecap="round"/>
+              <path d="M39 88 Q27 96 20 86" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+              <path d="M88 91 Q104 95 102 82" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+            </svg><span>Shiro</span>
+          </button>
+          <button class="character-sticker sticker-hima" type="button" data-message="Himawari says: may your year sparkle! ✨" aria-label="Himawari has a message">
+            <svg viewBox="0 0 110 130" role="img" aria-label="Baby Himawari in a yellow outfit">
+              <ellipse cx="55" cy="121" rx="29" ry="5" fill="#9ab8d4" opacity=".3"/>
+              <path d="M27 53 Q23 22 47 17 Q74 9 85 35 Q93 58 77 78 L34 78Z" fill="#f4c49e" stroke="#41435b" stroke-width="3"/>
+              <path d="M29 39 Q17 16 35 11 Q48 8 49 27 Q60 3 78 13 Q92 21 81 42 Q70 31 60 34 Q45 40 29 39Z" fill="#d7a83f" stroke="#41435b" stroke-width="3"/>
+              <circle cx="29" cy="25" r="8" fill="#e9bf53" stroke="#41435b" stroke-width="2"/><circle cx="81" cy="23" r="8" fill="#e9bf53" stroke="#41435b" stroke-width="2"/>
+              <ellipse cx="44" cy="53" rx="3.5" ry="5" fill="#30364d"/><ellipse cx="68" cy="53" rx="3.5" ry="5" fill="#30364d"/>
+              <path d="M49 64 Q56 70 63 64" fill="none" stroke="#aa6260" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M31 79 Q54 70 78 79 L84 108 L25 108Z" fill="#f3d45f" stroke="#41435b" stroke-width="3"/>
+              <path d="M39 105 L37 118 M70 105 L73 118" stroke="#41435b" stroke-width="5" stroke-linecap="round"/>
+            </svg><span>Himawari</span>
+          </button>
+          <span class="character-message" id="characterMessage" aria-live="polite">Tap a little friend for a message ✦</span>
+        </div>
+        <div class="tiny-note note-one">made with a little<br>extra thought ♡</div>
+        <div class="tiny-note note-two">2027, be kind!</div>
+      </div>
+      <div class="scroll-cue"><span></span> scroll a little</div>
+    </section>
+
+    <section class="memory-section section-wrap" id="memories">
+      <div class="section-heading">
+        <span class="section-tag">THE SCRAPBOOK · 01</span>
+        <p class="script-kicker">Collected, not forgotten</p>
+        <h2>Little moments,<br><em>kept forever.</em></h2>
+        <p>A year is made of tiny things: conversations, jokes, unexpected moments and memories that stay longer than we expect.</p>
+      </div>
+      <div class="scrapbook-grid" id="memoryGrid">
+        <article class="memory-card card-tilt">
+          <span class="tape"></span><span class="card-number">01 / FAVOURITE MEMORY</span>
+          <div class="memory-doodle">✿</div><h3>One to keep close</h3>
+          <p class="editable-hint">[Ayush: add a favourite memory here.]</p>
+          <span class="card-foot">a little moment, a lasting smile</span>
+        </article>
+        <article class="memory-card card-lilac card-tilt">
+          <span class="tape tape-lilac"></span><span class="card-number">02 / THE SILLY FILE</span>
+          <div class="memory-doodle">☻</div><h3>The silly moments</h3>
+          <p class="editable-hint">[Add an inside joke, a funny moment, or something that still makes you smile.]</p>
+          <span class="card-foot">officially unserious business</span>
+        </article>
+        <article class="memory-card card-cream card-tilt">
+          <span class="tape tape-gold"></span><span class="card-number">03 / A LITTLE NOTE</span>
+          <div class="memory-doodle">✧</div><h3>Something I'll remember</h3>
+          <p class="editable-hint">[Write something meaningful you want Vanya to remember.]</p>
+          <span class="card-foot">saved somewhere safe</span>
+        </article>
+        <article class="memory-card card-pink card-tilt">
+          <span class="tape"></span><span class="card-number">04 / NEXT CHAPTER</span>
+          <div class="memory-doodle">☼</div><h3>A wish for 2027</h3>
+          <p class="editable-hint">[Add a personal wish for the year ahead.]</p>
+          <span class="card-foot">more good days, please</span>
+        </article>
+      </div>
+
+      <div class="gallery-header">
+        <div><span class="section-tag">THE PHOTO CORNER · 02</span><h3>Snapshots & little things</h3><p>Replace these sample frames with your own photographs and captions.</p></div>
+        <span class="photo-stamp">MEMORIES<br>INSIDE ♡</span>
+      </div>
+      <div class="photo-grid" id="photoGrid">
+        <figure class="photo-placeholder photo-tall"><div class="photo-art art-one"><span>✿</span></div><figcaption><strong>[Photo 01]</strong><small>[Add a caption and date]</small></figcaption></figure>
+        <figure class="photo-placeholder"><div class="photo-art art-two"><span>☁</span></div><figcaption><strong>[Photo 02]</strong><small>[Add a caption and date]</small></figcaption></figure>
+        <figure class="photo-placeholder"><div class="photo-art art-three"><span>✧</span></div><figcaption><strong>[Photo 03]</strong><small>[Add a caption and date]</small></figcaption></figure>
+      </div>
+      <div class="puffer-note">
+        <div class="puffer-mini" aria-hidden="true">🐡</div>
+        <div><span class="section-tag">PUFFERFISH POST OFFICE</span><h3>A tiny reminder from Puff</h3><p>Even the smallest things can make a day brighter. Keep noticing them.</p></div>
+        <span class="postmark">DELIVERED<br>WITH CARE</span>
+      </div>
+    </section>
+
+    <section class="dedication-section" id="dedication">
+      <div class="dedication-inner">
+        <span class="section-tag">A NOTE, JUST FOR YOU · 03</span>
+        <div class="quote-mark">“</div>
+        <p class="script-kicker">For you, Vanya.</p>
+        <h2>Some moments become special<br>without making a lot of noise.</h2>
+        <p class="dedication-copy">They simply find a place in our memories. Here's to keeping the good ones close, learning from the difficult ones, and making room for new stories in 2027.</p>
+        <p class="dedication-signoff">Wishing you a year full of good things.</p>
+        <div class="signature">— Ayush</div>
+        <button class="secret-button" id="secretButton" type="button" aria-expanded="false">Psst… one tiny extra note <span>♡</span></button>
+        <p class="secret-note" id="secretNote" hidden>[Ayush: add a short private note here before sharing.]</p>
+      </div>
+      <div class="dedication-decoration" aria-hidden="true"><span>✦</span><span>♡</span><span>✧</span><span>✳</span></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-puffer">🐡</div>
+    <p>Made with care, a little creativity, and lots of pastel pixels.</p>
+    <small>Created by Ayush + ChatGPT · A little time capsule for Vanya · 2027</small>
+    <a href="#top" class="back-top">back to the beginning ↑</a>
+  </footer>
+
+  <div class="celebration" id="celebration" aria-hidden="true">
+    <canvas id="fireworksCanvas"></canvas>
+    <div class="celebration-stars" id="celebrationStars"></div>
+    <div class="celebration-content">
+      <p class="celebration-overline">THE NEXT CHAPTER BEGINS</p>
+      <div class="transition-years"><span class="year-old" id="yearOld">2026</span><span class="year-arrow">→</span><strong class="year-new" id="yearNew">2027</strong></div>
+      <p class="celebration-script">A brand-new little adventure</p>
+      <h2>HAPPY NEW YEAR,<br><em>VANYA!</em></h2>
+      <p class="celebration-wish">May 2027 bring you gentle days, unexpected joy, reasons to laugh, and beautiful things to look forward to.</p>
+      <button class="celebration-close" id="closeCelebration" type="button">Keep this little moment ♡</button>
+    </div>
+    <div class="celebration-corner">01 / 01 / 2027</div>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
